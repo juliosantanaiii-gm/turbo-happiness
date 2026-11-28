@@ -21608,6 +21608,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21144412592",
       "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 7,
+      "name": "Saturday standard",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21155957710",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -40618,6 +40627,15 @@
           "distance": 12246.5,
           "elevation_gain": 116.0,
           "moving_time": 3462.0
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "21155957710"
+          ],
+          "count": 1,
+          "distance": 16134.4,
+          "elevation_gain": 123.0,
+          "moving_time": 4431.0
         }
       },
       "Walk": {
@@ -40945,7 +40963,7 @@
       }
     }
   },
-  "generated_at": "2026-11-27T23:09:13.496314+00:00",
+  "generated_at": "2026-11-28T22:00:09.433042+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/27259633",
   "repo": "juliosantanaiii-gm/turbo-happiness",
