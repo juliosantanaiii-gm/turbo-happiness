@@ -31224,5 +31224,18 @@
     "start_date_local": "2026-11-28T07:40:33Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 22814.6,
+    "elevation_gain": 91.0,
+    "id": "21167731682",
+    "moving_time": 6495.0,
+    "name": "Sunday standard/long run \ud83d\udeeb",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-29T06:39:28Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
