@@ -31250,5 +31250,31 @@
     "start_date_local": "2026-11-30T11:59:53Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 14538.5,
+    "elevation_gain": 66.0,
+    "id": "21185353038",
+    "moving_time": 3689.0,
+    "name": "Festive \ud83c\udf84",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-01T06:00:20Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 19901.3,
+    "elevation_gain": 89.0,
+    "id": "21198424211",
+    "moving_time": 5365.0,
+    "name": "Medium Long",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-02T05:40:46Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
