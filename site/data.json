@@ -21653,6 +21653,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21198424211",
       "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 5,
+      "name": "Morning Swim",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21210826300",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -40708,6 +40717,15 @@
           "distance": 19901.3,
           "elevation_gain": 89.0,
           "moving_time": 5365.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "21210826300"
+          ],
+          "count": 1,
+          "distance": 16316.5,
+          "elevation_gain": 69.0,
+          "moving_time": 4643.0
         }
       },
       "Walk": {
@@ -41035,7 +41053,7 @@
       }
     }
   },
-  "generated_at": "2026-12-02T12:49:13.321913+00:00",
+  "generated_at": "2026-12-03T16:59:34.805603+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/27259633",
   "repo": "juliosantanaiii-gm/turbo-happiness",
