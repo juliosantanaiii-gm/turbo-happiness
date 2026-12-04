@@ -31289,5 +31289,18 @@
     "start_date_local": "2026-12-03T05:41:38Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 12895.8,
+    "elevation_gain": 49.0,
+    "id": "21222539733",
+    "moving_time": 3710.0,
+    "name": "Homeward Bound",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-04T05:34:03Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
