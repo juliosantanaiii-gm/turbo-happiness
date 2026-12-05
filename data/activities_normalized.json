@@ -31302,5 +31302,18 @@
     "start_date_local": "2026-12-04T05:34:03Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 28389.3,
+    "elevation_gain": 122.0,
+    "id": "21239833695",
+    "moving_time": 7553.0,
+    "name": "Saturday standard",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-05T06:55:11Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
