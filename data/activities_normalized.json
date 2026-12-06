@@ -31315,5 +31315,18 @@
     "start_date_local": "2026-12-05T06:55:11Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 11674.8,
+    "elevation_gain": 85.0,
+    "id": "21251966357",
+    "moving_time": 3353.0,
+    "name": "St Nicholas Day \ud83c\udf85",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-06T08:00:45Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
