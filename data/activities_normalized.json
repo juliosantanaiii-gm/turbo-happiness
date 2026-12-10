@@ -31354,5 +31354,18 @@
     "start_date_local": "2026-12-08T05:02:11Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 20938.2,
+    "elevation_gain": 350.0,
+    "id": "21286003246",
+    "moving_time": 5807.0,
+    "name": "Set the night alight",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-09T05:25:36Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
