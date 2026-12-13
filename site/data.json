@@ -21734,6 +21734,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21308708774",
       "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 6,
+      "name": "Citius Pre",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21321024876",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -40870,6 +40879,15 @@
           "distance": 14895.2,
           "elevation_gain": 160.0,
           "moving_time": 4154.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21321024876"
+          ],
+          "count": 1,
+          "distance": 14505.5,
+          "elevation_gain": 124.0,
+          "moving_time": 3976.0
         }
       },
       "Walk": {
@@ -41197,7 +41215,7 @@
       }
     }
   },
-  "generated_at": "2026-12-12T07:21:37.967079+00:00",
+  "generated_at": "2026-12-13T05:47:52.446798+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/27259633",
   "repo": "juliosantanaiii-gm/turbo-happiness",
