@@ -31419,5 +31419,18 @@
     "start_date_local": "2026-12-13T06:36:55Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 11314.2,
+    "elevation_gain": 111.0,
+    "id": "21342255740",
+    "moving_time": 3317.0,
+    "name": "Grateful",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-14T05:44:14Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
