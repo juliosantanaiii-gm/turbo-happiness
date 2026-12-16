@@ -31432,5 +31432,18 @@
     "start_date_local": "2026-12-14T05:44:14Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 17743.1,
+    "elevation_gain": 39.0,
+    "id": "21354506262",
+    "moving_time": 4564.0,
+    "name": "Tuesday tempo",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-15T05:55:10Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

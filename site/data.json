@@ -21761,6 +21761,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21342255740",
       "year": 2026
+    },
+    {
+      "date": "2026-12-15",
+      "hour": 5,
+      "name": "Tuesday tempo",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21354506262",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -40924,6 +40933,15 @@
           "distance": 11314.2,
           "elevation_gain": 111.0,
           "moving_time": 3317.0
+        },
+        "2026-12-15": {
+          "activity_ids": [
+            "21354506262"
+          ],
+          "count": 1,
+          "distance": 17743.1,
+          "elevation_gain": 39.0,
+          "moving_time": 4564.0
         }
       },
       "Walk": {
@@ -41251,7 +41269,7 @@
       }
     }
   },
-  "generated_at": "2026-12-15T11:47:33.907224+00:00",
+  "generated_at": "2026-12-16T07:15:24.306519+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/27259633",
   "repo": "juliosantanaiii-gm/turbo-happiness",
