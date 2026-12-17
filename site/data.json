@@ -21779,6 +21779,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21366381676",
       "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 5,
+      "name": "A Long December",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21377493944",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -40960,6 +40969,15 @@
           "distance": 22588.2,
           "elevation_gain": 234.0,
           "moving_time": 6146.0
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "21377493944"
+          ],
+          "count": 1,
+          "distance": 12918.0,
+          "elevation_gain": 144.0,
+          "moving_time": 3724.0
         }
       },
       "Walk": {
@@ -41287,7 +41305,7 @@
       }
     }
   },
-  "generated_at": "2026-12-16T22:28:50.587263+00:00",
+  "generated_at": "2026-12-17T19:29:53.269230+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/27259633",
   "repo": "juliosantanaiii-gm/turbo-happiness",
