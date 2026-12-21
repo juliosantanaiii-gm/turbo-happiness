@@ -21833,6 +21833,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21411412654",
       "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 12,
+      "name": "Kid's first NTM ascent",
+      "subtype": "Hike",
+      "type": "Hike",
+      "url": "https://www.strava.com/activities/21414120610",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-21",
+      "hour": 5,
+      "name": "Solstice",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21420220410",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -37932,6 +37950,15 @@
           "distance": 10781.7,
           "elevation_gain": 327.0,
           "moving_time": 9526.0
+        },
+        "2026-12-20": {
+          "activity_ids": [
+            "21414120610"
+          ],
+          "count": 1,
+          "distance": 3689.5,
+          "elevation_gain": 188.0,
+          "moving_time": 4263.0
         }
       },
       "IceSkate": {
@@ -41050,6 +41077,15 @@
           "distance": 30278.9,
           "elevation_gain": 136.0,
           "moving_time": 8335.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "21420220410"
+          ],
+          "count": 1,
+          "distance": 11301.8,
+          "elevation_gain": 89.0,
+          "moving_time": 3257.0
         }
       },
       "Walk": {
@@ -41395,7 +41431,7 @@
       }
     }
   },
-  "generated_at": "2026-12-20T18:59:39.666013+00:00",
+  "generated_at": "2026-12-21T22:20:08.996156+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/27259633",
   "repo": "juliosantanaiii-gm/turbo-happiness",

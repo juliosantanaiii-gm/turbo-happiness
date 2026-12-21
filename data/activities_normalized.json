@@ -31536,5 +31536,31 @@
     "start_date_local": "2026-12-20T05:59:44Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 3689.5,
+    "elevation_gain": 188.0,
+    "id": "21414120610",
+    "moving_time": 4263.0,
+    "name": "Kid's first NTM ascent",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-20T12:05:40Z",
+    "type": "Hike",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 11301.8,
+    "elevation_gain": 89.0,
+    "id": "21420220410",
+    "moving_time": 3257.0,
+    "name": "Solstice",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-21T05:43:55Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
