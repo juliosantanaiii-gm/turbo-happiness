@@ -31562,5 +31562,31 @@
     "start_date_local": "2026-12-21T05:43:55Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 6097.7,
+    "elevation_gain": 23.0,
+    "id": "21431148080",
+    "moving_time": 1742.0,
+    "name": "Snowglobe",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-22T05:08:05Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 9977.9,
+    "elevation_gain": 0.0,
+    "id": "21432176884",
+    "moving_time": 3063.0,
+    "name": "Woof",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-22T06:05:28Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
