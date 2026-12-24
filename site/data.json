@@ -21878,6 +21878,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21445773971",
       "year": 2026
+    },
+    {
+      "date": "2026-12-24",
+      "hour": 9,
+      "name": "J\u00f3lab\u00f3kafl\u00f3\u00f0",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21457505080",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -41132,6 +41141,15 @@
           "distance": 21108.9,
           "elevation_gain": 156.0,
           "moving_time": 5834.0
+        },
+        "2026-12-24": {
+          "activity_ids": [
+            "21457505080"
+          ],
+          "count": 1,
+          "distance": 13050.7,
+          "elevation_gain": 102.0,
+          "moving_time": 3786.0
         }
       },
       "Walk": {
@@ -41477,7 +41495,7 @@
       }
     }
   },
-  "generated_at": "2026-12-23T20:23:16.495435+00:00",
+  "generated_at": "2026-12-24T20:26:34.113437+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/27259633",
   "repo": "juliosantanaiii-gm/turbo-happiness",

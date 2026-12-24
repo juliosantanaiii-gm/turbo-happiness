@@ -31601,5 +31601,18 @@
     "start_date_local": "2026-12-23T08:37:44Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 13050.7,
+    "elevation_gain": 102.0,
+    "id": "21457505080",
+    "moving_time": 3786.0,
+    "name": "J\u00f3lab\u00f3kafl\u00f3\u00f0",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-24T09:51:09Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
