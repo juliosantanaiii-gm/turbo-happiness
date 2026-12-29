@@ -21923,6 +21923,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21500320755",
       "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 5,
+      "name": "It's on",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21510247469",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -41222,6 +41231,15 @@
           "distance": 11287.6,
           "elevation_gain": 71.0,
           "moving_time": 3554.0
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "21510247469"
+          ],
+          "count": 1,
+          "distance": 17869.8,
+          "elevation_gain": 32.0,
+          "moving_time": 4683.0
         }
       },
       "Walk": {
@@ -41567,7 +41585,7 @@
       }
     }
   },
-  "generated_at": "2026-12-29T00:01:43.728109+00:00",
+  "generated_at": "2026-12-29T21:41:39.356177+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/27259633",
   "repo": "juliosantanaiii-gm/turbo-happiness",
