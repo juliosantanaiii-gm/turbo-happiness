@@ -31679,5 +31679,31 @@
     "start_date_local": "2026-12-29T05:55:41Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21515113760",
+    "moving_time": 3730.0,
+    "name": "Afternoon Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-29T13:53:36Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 24169.5,
+    "elevation_gain": 220.0,
+    "id": "21523126206",
+    "moving_time": 6882.0,
+    "name": "Caminante, no hay camino",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-30T06:04:19Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

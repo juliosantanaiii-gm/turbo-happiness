@@ -21932,6 +21932,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21510247469",
       "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 13,
+      "name": "Afternoon Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21515113760",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "hour": 6,
+      "name": "Caminante, no hay camino",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21523126206",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -41240,6 +41258,15 @@
           "distance": 17869.8,
           "elevation_gain": 32.0,
           "moving_time": 4683.0
+        },
+        "2026-12-30": {
+          "activity_ids": [
+            "21523126206"
+          ],
+          "count": 1,
+          "distance": 24169.5,
+          "elevation_gain": 220.0,
+          "moving_time": 6882.0
         }
       },
       "Walk": {
@@ -41560,6 +41587,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2705.0
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "21515113760"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3730.0
         }
       },
       "Workout": {
@@ -41585,7 +41621,7 @@
       }
     }
   },
-  "generated_at": "2026-12-29T21:41:39.356177+00:00",
+  "generated_at": "2026-12-30T23:33:42.050031+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/27259633",
   "repo": "juliosantanaiii-gm/turbo-happiness",
