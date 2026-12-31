@@ -21950,6 +21950,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21523126206",
       "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 5,
+      "name": "No tempo tempo",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21534540261",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 6,
+      "name": "One more mile",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21534849407",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -41267,6 +41285,16 @@
           "distance": 24169.5,
           "elevation_gain": 220.0,
           "moving_time": 6882.0
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "21534540261",
+            "21534849407"
+          ],
+          "count": 2,
+          "distance": 13678.3,
+          "elevation_gain": 42.0,
+          "moving_time": 3834.0
         }
       },
       "Walk": {
@@ -41621,7 +41649,7 @@
       }
     }
   },
-  "generated_at": "2026-12-30T23:33:42.050031+00:00",
+  "generated_at": "2026-12-31T21:10:11.425063+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/27259633",
   "repo": "juliosantanaiii-gm/turbo-happiness",

@@ -31705,5 +31705,31 @@
     "start_date_local": "2026-12-30T06:04:19Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 11430.9,
+    "elevation_gain": 39.0,
+    "id": "21534540261",
+    "moving_time": 3198.0,
+    "name": "No tempo tempo",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-31T05:34:07Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 2247.4,
+    "elevation_gain": 3.0,
+    "id": "21534849407",
+    "moving_time": 636.0,
+    "name": "One more mile",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-31T06:50:37Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
