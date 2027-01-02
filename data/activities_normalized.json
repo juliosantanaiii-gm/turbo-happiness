@@ -31744,5 +31744,18 @@
     "start_date_local": "2027-01-01T09:22:17Z",
     "type": "Run",
     "year": 2027
+  },
+  {
+    "date": "2027-01-02",
+    "distance": 16696.2,
+    "elevation_gain": 81.0,
+    "id": "21559166519",
+    "moving_time": 4528.0,
+    "name": "Saturday standard",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2027-01-02T07:41:03Z",
+    "type": "Run",
+    "year": 2027
   }
 ]
